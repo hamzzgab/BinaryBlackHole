@@ -1,0 +1,30 @@
+site_name: Binary Black Hole
+site_description: Personal notes on data structures and algorithms
+repo_url: https://github.com/hamzagabajiwala/binary-black-hole
+repo_name: binary-black-hole
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: black
+      accent: deep orange
+  features:
+    - navigation.instant
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Arrays: arrays.md
+  - Linked Lists: linked_lists.md
+  - Trees: trees.md
+  - Sorting: sorting.md
+  - Recursion: recursion.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - tables
+  - admonition
