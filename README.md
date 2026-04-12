@@ -7,7 +7,7 @@
 
 A personal learning repo for data structures and algorithms in Python.
 
-**[View the docs →](https://hamzagabajiwala.github.io/binary-black-hole)**
+**[View the docs →](https://hamzzgab.github.io/binary-black-hole/)**
 
 ## Topics
 
